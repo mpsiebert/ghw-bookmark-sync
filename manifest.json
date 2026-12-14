@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "GHW Bookmark Sync",
+  "version": "0.2.1",
+  "description": "Preview and apply Global Hack Week bookmark updates.",
+  "permissions": ["bookmarks", "storage"],
+  "action": {
+    "default_title": "GHW Bookmark Sync",
+    "default_popup": "popup.html"
+  }
+}
